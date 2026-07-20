@@ -1,4 +1,4 @@
-# Receipt Intelligence API
+# AI Receipt Scanner
 
 Upload a receipt image → get structured JSON back.
 
