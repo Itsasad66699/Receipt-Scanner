@@ -1,6 +1,3 @@
-<img width="1349" height="641" alt="Setting Tab" src="https://github.com/user-attachments/assets/5a1a63b5-9bd8-43be-aa7c-27ead1c63350" />
-<img width="1350" height="637" alt="Receipt Tab" src="https://github.com/user-attachments/assets/f9af2472-a3aa-4acb-9e0e-18b9b542ebf8" />
-<img width="1349" height="645" alt="Dashboard" src="https://github.com/user-attachments/assets/5ca55a52-3362-4b73-aff9-64153f6ea8d3" />
 # AI Receipt Scanner
 
 Upload a receipt image → get structured JSON back.
@@ -88,4 +85,6 @@ tests/test_pipeline.py        # End-to-end pipeline tests
 
 See [PROJECT_ROADMAP.md](./PROJECT_ROADMAP.md) — next step is Stage 2 (database persistence).
 
-This is for checking...
+<img width="1349" height="641" alt="Setting Tab" src="https://github.com/user-attachments/assets/5a1a63b5-9bd8-43be-aa7c-27ead1c63350" />
+<img width="1350" height="637" alt="Receipt Tab" src="https://github.com/user-attachments/assets/f9af2472-a3aa-4acb-9e0e-18b9b542ebf8" />
+<img width="1349" height="645" alt="Dashboard" src="https://github.com/user-attachments/assets/5ca55a52-3362-4b73-aff9-64153f6ea8d3" />
